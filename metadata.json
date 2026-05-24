@@ -1,0 +1,6 @@
+{
+  "name": "adkpp eksklusif: Fine Jewelry & Watch Boutique",
+  "description": "Premium luxury jewelry boutique presenting fine chronometers, cushion-cut rings, astral necklaces, custom engraving, and a diamond certifier scanner with precise finger size controllers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
